@@ -47,6 +47,7 @@ RPent is built for four kinds of users:
 
 ## What's NEW!
 
+- [2026/12] 🔥 **RPent-Lento**: Released the asynchronous closed-loop RPent-Lento branch; model inference serving is powered by **[RUAInfer](https://github.com/RLinf/RUAInfer)**. See the [Lento guide](docs/source-en/rst_source/guides/lento.rst).
 - [2026/11] 🔥 In PyRUA Mode, the planner groups robot actions in Python. Inspect the saved code and tool calls after the run. See the [PyRUA guide](https://rpent.readthedocs.io/en/latest/rst_source/guides/pyrua.html).
 - [2026/11] 🔥 Replaced per-robot `pyproject.toml` extras with per-component environment installation and diagnostics via `./rpent-install.sh` (`rpent-install`). See the [installation & migration guide](https://rpent.readthedocs.io/en/latest/rst_source/get_started/installation.html).
 - [2026/11] 🔥 Fixed an issue that caused the API planner to underperform. With DeepSeek V4.1 Flash, the API planner achieved a success rate of **65.6% (164/250)** on RoboTwin C2R. See the [Leaderboard](https://rpent.readthedocs.io/en/latest/rst_source/leaderboard/index.html).

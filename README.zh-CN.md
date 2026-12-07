@@ -47,6 +47,7 @@ RPent 面向以下四类用户：
 
 ## 最新动态
 
+- [2026/12] 🔥 **RPent-Lento**：发布异步物理闭环分支 RPent-Lento，其底层多角色推理服务统一由 **[RUAInfer](https://github.com/RLinf/RUAInfer)** 提供。详见 [RPent-Lento 指南](docs/source-zh/rst_source/guides/lento.rst)。
 - [2026/11] 🔥 PyRUA 模式下，规划器用 Python 编排机器人动作。运行结束后，可查看代码和工具调用记录。详见 [PyRUA 指南](https://rpent.readthedocs.io/zh-cn/latest/rst_source/guides/pyrua.html)。
 - [2026/11] 🔥 新增按组件隔离的环境安装与诊断工具 `./rpent-install.sh`（`rpent-install`），替代原有的 `pyproject.toml` extras。详见 [安装与迁移指南](https://rpent.readthedocs.io/zh-cn/latest/rst_source/get_started/installation.html)。
 - [2026/11] 🔥 修复 API 规划器性能较差的问题。搭配 DeepSeek V4.1 Flash，API 规划器在 RoboTwin C2R 上的成功率达到 **65.6%（164/250）**。详见 [排行榜](https://rpent.readthedocs.io/zh-cn/latest/rst_source/leaderboard/index.html)。

@@ -94,6 +94,7 @@ See :doc:`Installation <rst_source/get_started/installation>` for component setu
    Interactive Usage <rst_source/guides/dashboard>
    Flash Mode <rst_source/guides/flash>
    PyRUA Mode <rst_source/guides/pyrua>
+   RPent-Lento (RUAInfer) <rst_source/guides/lento>
    Trajectory Collection and Data Flywheel <rst_source/guides/flywheel>
    Remote Services and Parallel Runs <rst_source/guides/advanced_deployment>
 
